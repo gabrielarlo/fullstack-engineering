@@ -2,6 +2,9 @@
 
 Personal OpenCode configuration: agents, skills, rules, plugins, and commands.
 
+- Public sanitized mirror: [gabrielarlo/fullstack-engineering](https://github.com/gabrielarlo/fullstack-engineering)
+- License: [MIT](LICENSE)
+
 ## Layout
 
 - `agents/` — custom subagents (kanban flow, reviewers, challengers)
