@@ -1,0 +1,9 @@
+{
+  "clipHosts": [
+    "example.com",
+    "opencode.ai",
+    "github.com",
+    "raw.githubusercontent.com",
+    "developer.mozilla.org"
+  ]
+}

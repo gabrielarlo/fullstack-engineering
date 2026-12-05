@@ -1,0 +1,11 @@
+# Secrets and local state: never commit
+service.json
+opencode.json
+cli.json
+*.bak*
+jev-effort-state.json
+.env
+.DS_Store
+node_modules/
+.playwright-mcp/*
+commands/push-to-public-opencode.md

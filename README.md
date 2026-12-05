@@ -1,0 +1,24 @@
+# opencode-local-root
+
+Personal OpenCode configuration: agents, skills, rules, plugins, and commands.
+
+## Layout
+
+- `agents/` — custom subagents (kanban flow, reviewers, challengers)
+- `skills/` — agent skills
+- `rules/` — global guidelines loaded via `opencode.json` instructions
+- `plugins/` — local plugins (`jev-effort`, `prompt-reviewer-gate`, etc.)
+- `commands/` — custom slash commands
+- `project/` — per-project overrides
+- `mcp/` — MCP server helpers
+- `AGENTS.md` — operating policy (source of truth)
+
+## Setup
+
+Requires OpenCode. Symlink or clone to `~/.config/opencode`.
+
+## Key behaviors
+
+- Plan triage, plan-challenger gate, and prompt-reviewer gate enforce review steps.
+- Kanban editor/reviewer are test-driven and scope-aware (unit vs UI vs n/a via Laya/Jev).
+- Memory plugin (`obsidian-memory`) provides scoped second-brain notes.

@@ -1,0 +1,11 @@
+{
+  "name": "jev-effort",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./tui": "./tui.tsx",
+    "./gui-experimental": "./gui-experimental.cjs"
+  }
+}

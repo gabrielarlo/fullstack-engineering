@@ -1,0 +1,5 @@
+id = "jev-effort"
+name = "jev-effort"
+version = "1.0.0"
+contract = "1.0"
+description = "Show the Jev-selected reasoning effort in the session header (Rune Luau half; the server part persists the variant)."
